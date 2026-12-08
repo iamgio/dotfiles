@@ -196,7 +196,7 @@ done
 # Use Stow to create symlinks
 print_step "Creating symlinks with Stow..."
 
-packages=("git" "zsh" "ghostty" "tmux" "hammerspoon" "claude")
+packages=("git" "zsh" "ghostty" "tmux" "rex" "hammerspoon" "claude")
 for package in "${packages[@]}"; do
     if [[ -d "$package" ]]; then
         print_step "Stowing $package..."
